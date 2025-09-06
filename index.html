@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard - Student Progress Dashboard</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2 class="sidebar-heading">Edu Board</h2>
+            <ul>
+                <li><a href="#"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+                <li><a href="#"><i class="fas fa-book"></i><span>Subjects</span></a></li>
+                <li><a href="#"><i class="fas fa-calendar-check"></i><span>Attendance</span></a></li>
+                <li><a href="#"><i class="fas fa-user"></i><span>Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="header">
+                <h1 class="header-heading">Student Dashboard</h1>
+                <div class="profile">
+                    <span>Sangeetha</span>
+                    <i class="fas fa-bell"></i>
+                </div>
+            </header>
+
+
+            <section class="overview-cards" id="sectionViewCards">
+                <article class="card">
+                    <h3>GPA</h3>
+                    <p>3.8</p>
+                </article>
+                <article class="card">
+                    <h3>Attendance</h3>
+                    <p>95%</p>
+                </article>
+                <article class="card">
+                    <h3>Assignments Due</h3>
+                    <p>3</p>
+                </article>
+                <article class="card">
+                    <h3>Total Credits</h3>
+                    <p>120</p>
+                </article>
+            </section>
+
+
+            <section class="progress-table" id="sectionSubjects">
+                <h2>Subject Progress</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Progress</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 85%"></div>
+                                </div>
+                            </td>
+                            <td>A</td>
+                        </tr>
+                        <tr>
+                            <td>Physics</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 70%"></div>
+                                </div>
+                            </td>
+                            <td>B+</td>
+                        </tr>
+                        <tr>
+                            <td>Computer Science</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 90%"></div>
+                                </div>
+                            </td>
+                            <td>A+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+
+            <section class="deadlines" id="sectionDetails">
+                <h2>Upcoming Deadlines</h2>
+                <div class="deadline-item">
+                    <span>Math Assignment</span>
+                    <span class="badge">2025-08-10</span>
+                </div>
+                <div class="deadline-item">
+                    <span>Physics Project</span>
+                    <span class="badge">2025-08-15</span>
+                </div>
+                <div class="deadline-item">
+                    <span>CS Lab Report</span>
+                    <span class="badge">2025-08-20</span>
+                </div>
+            </section>
+
+
+            <section class="profile-card" id="sectionProfile">
+                <h2>Student Profile</h2>
+                <p><strong>Name:</strong> Sangeetha</p>
+                <p><strong>Roll No:</strong> 212R1A0511</p>
+                <p><strong>Email:</strong> sangeetha@college.edu</p>
+                <p><strong>College:</strong> JNTUA University</p>
+                <p><strong>Department:</strong> Computer Science</p>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
